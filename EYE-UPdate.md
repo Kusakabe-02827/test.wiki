@@ -30,8 +30,10 @@ http://localhost:4480/#/login
 これらのファイルを客先の指示に従って移動する。前回の指示は、D:\extarnal_tool\Toolだった
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/fe2fda33-4b38-4551-8bc1-9bccd46d27f7)
 
-### 設定値の変更[個別開発機能設定一覧]
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/9ba7c5fe-412b-4365-af7a-198b73df0503)
+## 設定値の変更[個別開発機能設定一覧]
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/f2a99a16-21d5-42aa-81ef-c6a79a31daa8)
+
+### 監査対象者ファイル連携機能（AuditPersonAccountImportTool）
 #### KIBIT Eyeデータベース(Litiview)
 pgAdmin4 を開く
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/d5ef37dd-dc4b-4d7b-896c-534966c819ee)
@@ -65,7 +67,33 @@ D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportT
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/a47e0bab-0b2a-4d4b-8d50-2cdbfcbfb478)
 'v_doc_acc_add_info_scriptname', 'v_mail_audit_addinfo_document_scriptname', 'mail_audit_addinfo_document_flag'のそれぞれの値を設定値に変更する。
 
+#### タスクスケジューラの設定
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/43ac3d5d-207c-4893-bf6d-e9ed28021137)
+指示された実行スケジュールにしたがって設定する。
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f6f6b94-e84f-481e-bfe8-fe0dd554b510)
+タスクスケジューラを開く
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/765e7287-3ace-4513-b214-5b82dd30b474)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/de9a72c8-0c04-41aa-8077-401eabb9f570)
+タスク名はTask Schedule for Lit i View +　機能ファイル名
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/3cc5cf32-253a-4fe8-8147-0e736cc054a7)
+トリガー（発効時間）を設定する。
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f3b100a-3341-45f7-8a8f-1c36b984fde9)
+アクション、実行するファイルを指定する。
+OKを押して設定する
 
+#### 設定結果を確認
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6958966c-9986-4e7c-9c4e-e2fc1d974c7b)
+「課」になっているのを確認
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6cfd4e73-16d2-4c00-bbd6-0914540dfced)
+監査対象者ファイルの項目が追加されているのを確認
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/ce89b9b4-bf55-4cb7-b80b-a54398876dc4)
+監査対象者ファイル(入替)の項目が追加されているのを確認
 
+### ログインログアウト履歴出力（ExportLoginHistory）
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/1f1a8a55-0b3b-46e1-8db3-193564dd41d7)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/9abfebe8-46a0-4597-ab63-c30dc80eec52)
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/e4a19d74-5839-41be-9da7-1df4f2fc9160)
+ExportLoginHistory.configを編集
 
 
