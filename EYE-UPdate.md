@@ -91,8 +91,10 @@ OKを押して設定する
 
 ### ログインログアウト履歴出力（ExportLoginHistory）
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/1f1a8a55-0b3b-46e1-8db3-193564dd41d7)
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/9abfebe8-46a0-4597-ab63-c30dc80eec52)
 
+
+
+#### configファイルの設定
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/e4a19d74-5839-41be-9da7-1df4f2fc9160)
 ExportLoginHistory.configを編集
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/1852e91c-a3b5-410d-84ca-5e4d2def99f5)
@@ -100,3 +102,7 @@ err_alert_file_pathは、障害アラートファイル出力パラメーター(
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/909271cb-8741-403d-8504-6f35b4223a20)
 
 
+#### タスクスケジューラの設定
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6af0ffea-0b17-46be-8c5c-eee36e6e3784)
+タスク名はTask Schedule for Lit i View +　機能ファイル名
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/9abfebe8-46a0-4597-ab63-c30dc80eec52)
