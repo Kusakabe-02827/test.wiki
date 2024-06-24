@@ -95,5 +95,8 @@ OKを押して設定する
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/e4a19d74-5839-41be-9da7-1df4f2fc9160)
 ExportLoginHistory.configを編集
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/1852e91c-a3b5-410d-84ca-5e4d2def99f5)
+err_alert_file_pathは、障害アラートファイル出力パラメーター(お客様記入)シートの障害アラートファイル出力フォルダを指定する。
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/909271cb-8741-403d-8504-6f35b4223a20)
 
 
