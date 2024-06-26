@@ -149,7 +149,83 @@ C:\ACCESS_LOG\LogonLogoff 60
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/4a96417e-e3cc-4aa6-8d6a-393d485d2ef5)
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/d6e567e3-594b-47e3-be3f-b292a308ce42)
+
 [個別開発機能設定一覧]シートに従って修正する
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/2760fb1a-b84f-47be-998b-efe1ecf5131d)
+コミュニケーションサーバの遅延エラーコード（key="delay_alert_err_code" ）は 4 、記述を確認し違っていたら変更する。
+
+#### KIBIT Eyeデータベース(Litiview)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/99007843-85f3-4589-b21b-8603ea1e0299)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/817fd374-6099-4196-a30a-af8ee76b59e6)
+
+```
+SELECT property_key, property_value, user_id, delete_flag, created_date, last_update_date
+	FROM public.system_property
+	where property_key in ('audit_ai_rotate_interval');
+```
+を実行, audit_ai_rotate_intervalの値を、処理遅延アラートファイル出力パラメーター(お客様記入)シートの■ローテート間隔に従って修正する。
+
+
+#### タスクスケジューラの設定
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/81478424-f300-4f60-a268-13285085043d)
+
+タスク名はTask Schedule for Lit i View +　機能ファイル名
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/0cfc37a7-efb9-43b5-9894-aa977305b239)
+
+実行間隔は１日時刻は07：00
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/675b5334-cd5a-4397-a066-979e54df2076)
+
+アクションは実行ファイルを選択、引数は無し
+
+### 障害アラートファイル出力機能（ErrorAlertLogFileOutput）
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/b9edd670-949a-4ea4-b9cc-c6880576aaf5)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/e4a20c78-3081-4caf-91a5-c142f628ba06)
+
+#### configファイルの設定
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/2bc61c06-ebbb-439c-b762-716336fb785e)
+D:\extarnal_tool\Tool\ErrorAlertLogFileOutput\ErrorAlertMail.exe.config を開く
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/917b67e1-7ddd-488c-8a33-fb498b163050)
+
+手動取り込みにセットすること ??（シート:サーバ単位の設定値(個別機能)/サーバ種別を参照　とあるがどちらを優先？）
+```
+    <!-- サーバ種別(0=処理サーバ、1=集約サーバ、2=手動取り込みサーバ) -->
+    <add key="server_kind" value="2" />
+```
+[個別開発機能設定一覧]シートを参照して記述する。
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/d72ff77e-187e-444f-b549-dca23c6c39fe)
+error_code_communication.config を開いて確認する。
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/a011094c-5420-4838-9922-b0663201ca34)
+定期取込処理と人情報取込処理（＝人情報取込処理）の値を確認してセットする。
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/3ae30f30-bd79-40b2-af80-04c9882eeb17)
+
+#### KIBIT Eyeデータベース(Litiview)
+「audit_ai_rotate_interval」は、ＤＢのなかで、処理遅延ファイル出力機能と同値なので、修正済み
+
+#### タスクスケジューラの設定
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/70fb7d6c-6bec-4421-b896-bec260fe83b0)
+
+タスク名はTask Schedule for Lit i View +　機能ファイル名
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/b218c542-1cdd-46f7-be9f-12749605fc07)
+
+実行間隔は１日時刻は07：00
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/ccafbc1c-ee81-4b31-a95d-944174068bc9)
+D:\extarnal_tool\Tool\ErrorAlertLogFileOutput\ErrorAlertMail.exe ファイルを選択
+
+
+### 監査条件再適用ボタン非活性化 監査画面の全ページチェックボックス表示非表示
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/f176c002-b9c3-4246-a5d4-a65efd539ef5)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/5d9ea73d-133e-49ad-b71e-65a2083c9332)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/ba276802-ab28-4f2d-a948-cc4d895f621d)
 
 
 
