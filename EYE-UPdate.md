@@ -132,3 +132,4 @@ C:\ACCESS_LOG\LogonLogoff 60
 
 設定後画面でも確認する			
 
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/8ba49c5b-acff-4aa2-9e9b-9ef54e132150)
