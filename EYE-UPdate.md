@@ -18,10 +18,11 @@ http://localhost:4480/#/login
 「MUTB向け設定一覧_開発環境用.xlsx」と「スコープB_パラメータシート（個別開発）_三菱UFJ信託銀行様ヒアリング用.xlsx」を使用して作業を行う。
 
 ### 外部ツール配置（４つ）
-監査対象者ファイル連携機能（AuditPersonAccountImportTool.zip）
-ログインログアウト履歴出力（ExportLoginHistory.zip）
-処理遅延ファイル出力機能（DelayAlertLogFileOutput.zip）
-障害アラートファイル出力機能（ErrorAlertLogFileOutput.zip）
+- 監査対象者ファイル連携機能（AuditPersonAccountImportTool.zip）
+- ログインログアウト履歴出力（ExportLoginHistory.zip）
+- 処理遅延ファイル出力機能（DelayAlertLogFileOutput.zip）
+- 障害アラートファイル出力機能（ErrorAlertLogFileOutput.zip）
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/7253e6a7-203c-412b-9fe4-64d98d26fa34)
 
 それぞれ解凍する、Windows標準の解凍ツールは、フォルダが２つネストしてできるバグがあるので、２重にならないように注意する。
@@ -130,7 +131,10 @@ C:\ACCESS_LOG\LogonLogoff 60
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/cd38e13d-fdfe-4251-b9d8-132b6e355e1c)
 
-設定後画面でも確認する			
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/cc79c63d-bcbc-49eb-b08c-5baaa787644e)
 
+設定後画面でも確認する			
+
+
+### 処理遅延ファイル出力機能（DelayAlertLogFileOutput）
