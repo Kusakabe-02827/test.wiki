@@ -42,9 +42,11 @@ databases-litiview-Schemas-Tables-system_propertyを開く
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/f6061b2c-0d93-4b7b-bce6-22ce0c7cbe9e)
 
+```
 SELECT property_key, property_value, user_id, delete_flag, created_date, last_update_date
 	FROM public.system_property
 	where property_key in ('audit_person_file_enable_flag', 'account_and_account_group_edit_enable_flag');
+```
 を実行
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/fd15d2b5-3458-45a6-87e3-3cf3b0d8a593)
@@ -106,11 +108,27 @@ err_alert_file_pathは、障害アラートファイル出力パラメーター(
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6af0ffea-0b17-46be-8c5c-eee36e6e3784)
 
 タスク名はTask Schedule for Lit i View +　機能ファイル名
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/9abfebe8-46a0-4597-ab63-c30dc80eec52)
+
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/d707db97-1db1-4811-af00-d54499d9e0d8)
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/79da06a2-39c3-4490-958a-76fda6ca9b4d)
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/cd38e13d-fdfe-4251-b9d8-132b6e355e1c)
+
+トリガー（発効時間）を設定する。 
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/d1ab71cc-2b06-4755-9ab0-3206e1fd71b5)
 
+アクション、実行するファイルを指定する。 OKを押して設定する
+
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/79da06a2-39c3-4490-958a-76fda6ca9b4d)
+
+第1引数に、出力フォルダ名。第2引数に保持期間を設定する
+```
+C:\ACCESS_LOG\LogonLogoff 60
+```	
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/cd38e13d-fdfe-4251-b9d8-132b6e355e1c)
+
+設定後画面でも確認する			
 
