@@ -138,3 +138,18 @@ C:\ACCESS_LOG\LogonLogoff 60
 
 
 ### 処理遅延ファイル出力機能（DelayAlertLogFileOutput）
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/60f1cff1-5b93-4bc9-9248-54c89f276465)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/9dbe0b0c-5a67-4413-be8f-226e62ae1541)
+
+#### 解凍フォルダの確認
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/c361268f-a72d-45f0-8aed-b0befcd18f28)
+実行ファイルの直上が今回は「Release」になっている、このようなケースは正しいフォルダ名「DelayAlertLogFileOutput」に直してから、客先指定フォルダに移動する。
+
+#### コンフィグファイル修正
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/4a96417e-e3cc-4aa6-8d6a-393d485d2ef5)
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/d6e567e3-594b-47e3-be3f-b292a308ce42)
+[個別開発機能設定一覧]シートに従って修正する
+
+
+
