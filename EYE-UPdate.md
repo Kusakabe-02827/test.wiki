@@ -17,7 +17,7 @@ http://localhost:4480/#/login
 中に保存されている、
 「MUTB向け設定一覧_開発環境用.xlsx」と「スコープB_パラメータシート（個別開発）_三菱UFJ信託銀行様ヒアリング用.xlsx」を使用して作業を行う。
 
-### 外部ツール配置（４つ）
+## 外部ツール配置（４つ）
 - 監査対象者ファイル連携機能（AuditPersonAccountImportTool.zip）
 - ログインログアウト履歴出力（ExportLoginHistory.zip）
 - 処理遅延ファイル出力機能（DelayAlertLogFileOutput.zip）
@@ -25,19 +25,24 @@ http://localhost:4480/#/login
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/7253e6a7-203c-412b-9fe4-64d98d26fa34)
 
-それぞれ解凍する、Windows標準の解凍ツールは、フォルダが２つネストしてできるバグがあるので、２重にならないように注意する。
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/0e2d12e2-4712-4f37-a9db-6ca523b58df2)
 
-これらのファイルを客先の指示に従って移動する。前回の指示は、D:\extarnal_tool\Toolだった
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/0e2d12e2-4712-4f37-a9db-6ca523b58df2)
+それぞれ解凍する、Windows標準の解凍ツールは、フォルダが２つネストしてできるバグがあるので、２重にならないように注意する。
+
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/fe2fda33-4b38-4551-8bc1-9bccd46d27f7)
+これらのファイルを客先の指示に従って移動する。前回の指示は、D:\extarnal_tool\Toolだった
+
 
 ## 設定値の変更[個別開発機能設定一覧]
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/f2a99a16-21d5-42aa-81ef-c6a79a31daa8)
 
 ### 監査対象者ファイル連携機能（AuditPersonAccountImportTool）
 #### KIBIT Eyeデータベース(Litiview)
-pgAdmin4 を開く
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/d5ef37dd-dc4b-4d7b-896c-534966c819ee)
+pgAdmin4 を開く
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/494a373f-b390-43f7-8f04-04421b53f911)
 databases-litiview-Schemas-Tables-system_propertyを開く
 
@@ -55,14 +60,17 @@ properrty_valueを[個別開発機能設定一覧]の設定値に変更。
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/3a492c9b-16cc-467e-a74c-995178aa808e)
 databases-litiview-Schemas-Tables-default_meta_typeを開く
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/fac256fa-3f8b-4c89-bafd-601ab7809884)
 meta_type_id　91から94 を[個別開発機能設定一覧]の設定値に変更。
 
 #### ファイルの取込み先
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/28de2cf6-fc68-4c91-8ccb-5c42c4e26ac7)
 実際に、対象フォルダ（今回は、\\10.28.105.69\kibt_work\リンクファイル\人事データ\output\SKIBT301）存在しアクセスできるか確認する。
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/01fde34f-42b3-4816-ae67-09e87784707e)
 D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportTool.exe.config（exeのconfigファイル）を開く
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/acddf6ad-e83a-4f3f-84a7-f7c9aa982761)
  key="account_dir_path" valueを指定されたディレクトリ名に変更する
 
@@ -73,13 +81,17 @@ D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportT
 #### タスクスケジューラの設定
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/43ac3d5d-207c-4893-bf6d-e9ed28021137)
 指示された実行スケジュールにしたがって設定する。
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f6f6b94-e84f-481e-bfe8-fe0dd554b510)
 タスクスケジューラを開く
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/765e7287-3ace-4513-b214-5b82dd30b474)
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/de9a72c8-0c04-41aa-8077-401eabb9f570)
 タスク名はTask Schedule for Lit i View +　機能ファイル名
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/3cc5cf32-253a-4fe8-8147-0e736cc054a7)
 トリガー（発効時間）を設定する。
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f3b100a-3341-45f7-8a8f-1c36b984fde9)
 アクション、実行するファイルを指定する。
 OKを押して設定する
@@ -100,8 +112,10 @@ OKを押して設定する
 #### configファイルの設定
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/e4a19d74-5839-41be-9da7-1df4f2fc9160)
 ExportLoginHistory.configを編集
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/1852e91c-a3b5-410d-84ca-5e4d2def99f5)
 err_alert_file_pathは、障害アラートファイル出力パラメーター(お客様記入)シートの障害アラートファイル出力フォルダを指定する。
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/909271cb-8741-403d-8504-6f35b4223a20)
 
 
