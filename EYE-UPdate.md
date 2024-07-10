@@ -92,7 +92,9 @@ D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportT
 タスクスケジューラを開く
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/765e7287-3ace-4513-b214-5b82dd30b474)
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/de9a72c8-0c04-41aa-8077-401eabb9f570)
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/dd3d66ae-f048-4324-bc85-01e7baf9f4c2)
+
 
 タスク名はTask Schedule for Lit i View +　機能ファイル名
 
@@ -133,7 +135,8 @@ err_alert_file_pathは、障害アラートファイル出力パラメーター(
 
 
 #### タスクスケジューラの設定
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/6af0ffea-0b17-46be-8c5c-eee36e6e3784)
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/6e05e2d1-d4e9-4016-ae86-cb274f10e8fa)
 
 タスク名はTask Schedule for Lit i View +　機能ファイル名
 
