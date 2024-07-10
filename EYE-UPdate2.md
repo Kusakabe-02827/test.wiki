@@ -60,11 +60,20 @@ D:\litiview\Tomcat\conf\server.xmlを開く
 keytool -export -alias localhost -storepass changeit -file D:\litiview\Tomcat\conf\localhost.cer -keystore D:\litiview\Tomcat\conf\localhost-rsa.jks
 ```
 
+### 確認作業
+
+① 未読のメールをビュワー画面で開き、KIBITハイライトを選択し、KIBITハイライトを確認
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/37d57266-c49f-40f1-bec3-df4183285499)
+
+変更後ハイライトされていることを確認する。
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/85e39341-f7c1-47a5-87b0-a4352f92b638)
 
 
+② レビュー画面で高度検索でメールに存在しているキーワードを登録し、検索を実施し、エラー表示がないことを確認
 
-
-
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/0b1583e7-4a45-4686-a695-8ddf2cfa719f)
 
 
 
