@@ -80,28 +80,37 @@ D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportT
 
 #### タスクスケジューラの設定
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/43ac3d5d-207c-4893-bf6d-e9ed28021137)
+
 指示された実行スケジュールにしたがって設定する。
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f6f6b94-e84f-481e-bfe8-fe0dd554b510)
+
 タスクスケジューラを開く
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/765e7287-3ace-4513-b214-5b82dd30b474)
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/de9a72c8-0c04-41aa-8077-401eabb9f570)
+
 タスク名はTask Schedule for Lit i View +　機能ファイル名
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/3cc5cf32-253a-4fe8-8147-0e736cc054a7)
+
 トリガー（発効時間）を設定する。
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6f3b100a-3341-45f7-8a8f-1c36b984fde9)
+
 アクション、実行するファイルを指定する。
 OKを押して設定する
 
 #### 設定結果を確認
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6958966c-9986-4e7c-9c4e-e2fc1d974c7b)
 「課」になっているのを確認
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/6cfd4e73-16d2-4c00-bbd6-0914540dfced)
+
 監査対象者ファイルの項目が追加されているのを確認
+
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/ce89b9b4-bf55-4cb7-b80b-a54398876dc4)
+
 監査対象者ファイル(入替)の項目が追加されているのを確認
 
 ### ログインログアウト履歴出力（ExportLoginHistory）
@@ -157,6 +166,7 @@ C:\ACCESS_LOG\LogonLogoff 60
 
 #### 解凍フォルダの確認
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/c361268f-a72d-45f0-8aed-b0befcd18f28)
+
 実行ファイルの直上が今回は「Release」になっている、このようなケースは正しいフォルダ名「DelayAlertLogFileOutput」に直してから、客先指定フォルダに移動する。
 
 #### コンフィグファイル修正
@@ -216,6 +226,7 @@ D:\extarnal_tool\Tool\ErrorAlertLogFileOutput\ErrorAlertMail.exe.config を開�
 error_code_communication.config を開いて確認する。
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/a011094c-5420-4838-9922-b0663201ca34)
+
 定期取込処理と人情報取込処理（＝人情報取込処理）の値を確認してセットする。
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/3ae30f30-bd79-40b2-af80-04c9882eeb17)
 
