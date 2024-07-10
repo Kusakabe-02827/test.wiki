@@ -73,10 +73,9 @@ keytool -export -alias localhost -storepass changeit -file D:\litiview\Tomcat\co
 
 ② レビュー画面で高度検索でメールに存在しているキーワードを登録し、検索を実施し、エラー表示がないことを確認
 
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/0b1583e7-4a45-4686-a695-8ddf2cfa719f)
-
-![image](https://github.com/Kusakabe-02827/test/assets/126837024/5e75781f-daed-4a0f-a79d-e94045961310)
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/485331c8-031f-4dc7-91b5-2b8568d13798)
 
 
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/b901c3bd-e71a-4448-8fd1-cc5128ec743d)
 
 
