@@ -64,7 +64,7 @@ databases-litiview-Schemas-Tables-default_meta_typeを開く
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/fac256fa-3f8b-4c89-bafd-601ab7809884)
 meta_type_id　91から94 を[個別開発機能設定一覧]の設定値に変更。
 
-#### ファイルの取込み先
+#### ファイルの取込み元
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/28de2cf6-fc68-4c91-8ccb-5c42c4e26ac7)
 実際に、対象フォルダ（今回は、\\10.28.105.69\kibt_work\リンクファイル\人事データ\output\SKIBT301）存在しアクセスできるか確認する。
 

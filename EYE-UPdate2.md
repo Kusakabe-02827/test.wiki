@@ -37,7 +37,7 @@ Apache Tomcat/9.0.86の表示を確認する。
 エクセルシート「Tomcatのhttps通信設定」のシートに従って順に作業を行う
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/4046c4b3-05cb-4401-806a-3b5af394db92)
 
-C:\litiview\Tomcat\conf\server.xmlを開く
+D:\litiview\Tomcat\conf\server.xmlを開く
 ```
     <Connector port="8443" protocol="org.apache.coyote.http11.Http11AprProtocol"
                maxThreads="150" SSLEnabled="true"
@@ -57,7 +57,7 @@ C:\litiview\Tomcat\conf\server.xmlを開く
 書き換える、全角スペースに注意
 
 ```
-keytool -export -alias localhost -storepass changeit -file C:\litiview\Tomcat\conf\localhost.cer -keystore C:\litiview\Tomcat\conf\localhost-rsa.jks
+keytool -export -alias localhost -storepass changeit -file D:\litiview\Tomcat\conf\localhost.cer -keystore D:\litiview\Tomcat\conf\localhost-rsa.jks
 ```
 
 
