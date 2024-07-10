@@ -249,8 +249,29 @@ D:\extarnal_tool\Tool\ErrorAlertLogFileOutput\ErrorAlertMail.exe ファイルを
 
 ### 監査条件再適用ボタン非活性化 監査画面の全ページチェックボックス表示非表示
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/f176c002-b9c3-4246-a5d4-a65efd539ef5)
+
+#### 監査条件再適用ボタン非活性化
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/5d9ea73d-133e-49ad-b71e-65a2083c9332)
+
+「非活性化」を有効なのでここではTrue
+
+#### 動作確認
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/3eda1510-53d7-4c9e-b876-eb585cd5fd11)
+
+KIBIT-EYE画面上で、「監査条件設定」押下後、表示されるリストの「再適用」のカラムのボタンが押下できないようになっていることを確認。
+
+#### 全ページチェックボックス非表示
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/ba276802-ab28-4f2d-a948-cc4d895f621d)
+
+「非表示」でここではFalse
+
+#### 動作確認
+
+![image](https://github.com/Kusakabe-02827/test/assets/126837024/78dba026-fdc1-49f9-87bf-1a5d9843d5bb)
+
+全ページのチェックボックスが無くなっていることを確認
+
+
 
 
 
