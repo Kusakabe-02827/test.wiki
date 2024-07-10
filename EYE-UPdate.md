@@ -66,16 +66,20 @@ meta_type_id　91から94 を[個別開発機能設定一覧]の設定値に変�
 
 #### ファイルの取込み元
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/28de2cf6-fc68-4c91-8ccb-5c42c4e26ac7)
+
 実際に、対象フォルダ（今回は、\\10.28.105.69\kibt_work\リンクファイル\人事データ\output\SKIBT301）存在しアクセスできるか確認する。
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/01fde34f-42b3-4816-ae67-09e87784707e)
+
 D:\extarnal_tool\Tool\AuditPersonAccountImportTool\MUTBAuditPersonAccountImportTool.exe.config（exeのconfigファイル）を開く
 
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/acddf6ad-e83a-4f3f-84a7-f7c9aa982761)
+
  key="account_dir_path" valueを指定されたディレクトリ名に変更する
 
 #### KIBIT Eyeデータベース(Litiview)
 ![image](https://github.com/Kusakabe-02827/test/assets/126837024/a47e0bab-0b2a-4d4b-8d50-2cdbfcbfb478)
+
 'v_doc_acc_add_info_scriptname', 'v_mail_audit_addinfo_document_scriptname', 'mail_audit_addinfo_document_flag'のそれぞれの値を設定値に変更する。
 
 #### タスクスケジューラの設定
