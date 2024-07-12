@@ -9,6 +9,6 @@
 
 コンフィグファイルに指定されているフォルダを開く
 
-![image](https://github.com/user-attachments/assets/27a3eb6a-53f1-4886-9ff8-d4c3fd2b9d50)
+![image](https://github.com/user-attachments/assets/98d26b7b-98c4-4152-b286-94ddcbb6a517)
 
-タスクを実行して
+タスクを実行して、正常終了して、かつ、ファイルが作成されないこと確認する
