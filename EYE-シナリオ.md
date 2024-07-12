@@ -12,3 +12,5 @@
 ![image](https://github.com/user-attachments/assets/98d26b7b-98c4-4152-b286-94ddcbb6a517)
 
 タスクを実行して、正常終了して、かつ、ファイルが作成されないこと確認する
+
+## 2 	障害アラートファイル作成(定期取込機能)
