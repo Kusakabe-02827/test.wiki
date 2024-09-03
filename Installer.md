@@ -47,11 +47,9 @@ fatal: repository 'https://github.com/fronteo-bs/email-auditor.git/' not found
 ![image](https://github.com/user-attachments/assets/9e52d1d9-b5b0-4723-8e6a-04301e07b090)
 
 * トークンの設定
-
-
     トークンの名前を入力します（例：My New Token）。
     トークンの有効期限を設定します（1日、7日、30日、90日、カスタムなど）。
-    トークンに必要な権限（スコープ）を選択します。リポジトリにアクセスするためには、repoスコープを選択するのが一般的です。
+    トークンに必要な権限（スコープ）repoスコープを選択する。
 ![image](https://github.com/user-attachments/assets/e3a98b31-bef6-4e40-8a4e-2dda336d71ff)
 
 ![image](https://github.com/user-attachments/assets/43c11054-47b7-4d16-b2d9-0576d3f9ba61)
@@ -63,6 +61,8 @@ fatal: repository 'https://github.com/fronteo-bs/email-auditor.git/' not found
 生成されたトークンが表示される。このトークンは一度しか表示されないため、注意のこと。
 
 ![image](https://github.com/user-attachments/assets/6b716344-5bc2-4b14-8981-18a754645bf7)
+
+新しいトークンを取得したら、以下のようにリモートURLを設定し直し、トークンを使用して認証する。
 
 
 
