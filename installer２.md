@@ -20,7 +20,7 @@ C:\GitHub\fronteo-bs\KibitEye\sources\application_ea\Build　
 
 「Publish_KibitEye_Updater_x64_Build.bat」ファイルを実行する
 
-　→GitHubのリリースIssueにリリース日として年月を入力する（テンプレートの記述を参照して修正する）
+　→リリースする場合には、GitHubのリリースIssueにリリース日として年月を入力する（テンプレートの記述を参照して修正する）
 
 ![image](https://github.com/user-attachments/assets/27fff127-7235-4b1a-9db4-0c4d9a6e8133)
 
