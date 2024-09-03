@@ -3,9 +3,9 @@
 ### Gitの保存環境へ移動
 gitbash でフォルダ移動
 
-`
+```bash
 cd /c/GitHub/fronteo-bs/KibitEye/
-`
+```
 
 ① 「Publish_KibitEye_Updater_x64_Build.bat」ファイルを実行する(※コンパイル)
 　→GitHubのリリースIssueにリリース日として年月を入力する
