@@ -1,8 +1,8 @@
 # インストーラ及びアップデータ作成手順
 
 ### Gitのリポジトリから、目的のブランチのファイルを取得する
-自身のPCや、Sourcetree等から目的のファイルを取得し以下のフォルダに配置する。
-C:\GitHub\fronteo-bs\KibitEye\sources
+自身のPCや、Sourcetree等からGITHUBにある目的のブランチのファイルを取得し「C:\GitHub\fronteo-bs\KibitEye\sources」のフォルダに配置する。
+
 ![image](https://github.com/user-attachments/assets/fc78339d-c97a-4881-bb7c-08f68fc43708)
 
 
