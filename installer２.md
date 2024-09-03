@@ -3,7 +3,7 @@
 ### Gitのリポジトリから、目的のブランチのファイルを取得する
 自身のPCや、Sourcetree等からGITHUBにある目的のブランチのファイルを取得し「C:\GitHub\fronteo-bs\KibitEye\sources」のフォルダに配置する。
 
-![image](https://github.com/user-attachments/assets/fc78339d-c97a-4881-bb7c-08f68fc43708)
+![image](https://github.com/user-attachments/assets/d89c4d8b-c818-4740-94ab-6614a18968e6)
 
 
 ### コンパイルする。
