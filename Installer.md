@@ -33,8 +33,14 @@ fatal: repository 'https://github.com/fronteo-bs/email-auditor.git/' not found
 ![image](https://github.com/user-attachments/assets/914cf232-a265-4c8c-af85-12c0e531392e)
 * 「Personal access tokens」をクリックし、その後「Tokens (classic)」を選択
 ![image](https://github.com/user-attachments/assets/c6f60f82-a559-4a87-9e0a-c9026d9266f3)
+* 右上の「Generate new token」ボタンをクリック
+![image](https://github.com/user-attachments/assets/9e52d1d9-b5b0-4723-8e6a-04301e07b090)
+* トークンの設定
+    トークンの名前を入力します（例：My New Token）。
+    トークンの有効期限を設定します（1日、7日、30日、90日、カスタムなど）。
+    トークンに必要な権限（スコープ）を選択します。リポジトリにアクセスするためには、repoスコープを選択するのが一般的です。
+![image](https://github.com/user-attachments/assets/e3a98b31-bef6-4e40-8a4e-2dda336d71ff)
 
-![image](https://github.com/user-attachments/assets/1539cf39-a7c3-4395-a9c8-530292974c77)
 
 
 
