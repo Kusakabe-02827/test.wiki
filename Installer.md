@@ -25,6 +25,16 @@ fatal: repository 'https://github.com/fronteo-bs/email-auditor.git/' not found
 
 ```
 パーソナルトークンの有効期限が過ぎたか、別のユーザーの登録なので、パーソナルトークンの再取得と設定を行う。
+* GitHubにログイン
+![image](https://github.com/user-attachments/assets/73b83444-a301-4ec8-94a9-fc204f42c676)
+* 右上のプロフィールアイコンをクリックし、「Settings」を選択
+![image](https://github.com/user-attachments/assets/847df45a-3e4c-4414-91ac-c2bfb5832e56)
+* 左側のメニューから「Developer settings」を選択
+![image](https://github.com/user-attachments/assets/914cf232-a265-4c8c-af85-12c0e531392e)
+* 「Personal access tokens」をクリックし、その後「Tokens (classic)」を選択
+![image](https://github.com/user-attachments/assets/c6f60f82-a559-4a87-9e0a-c9026d9266f3)
+
+![image](https://github.com/user-attachments/assets/1539cf39-a7c3-4395-a9c8-530292974c77)
 
 
 
