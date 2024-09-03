@@ -1,13 +1,22 @@
 # インストーラ及びアップデータ作成手順
 
 ### Gitのリポジトリから、目的のブランチのファイルを取得する
-自身のPCや、Sourcetree等からGITHUBにある目的のブランチのファイルを取得し「C:\GitHub\fronteo-bs\KibitEye\sources」のフォルダに配置する。
+自身のPCや、Sourcetree等からGITHUBにある目的のブランチのファイルを取得し
+
+```
+C:\GitHub\fronteo-bs\KibitEye\sources
+```
+
+のフォルダに配置する。
 
 ![image](https://github.com/user-attachments/assets/d89c4d8b-c818-4740-94ab-6614a18968e6)
 
 
 ### コンパイルする。
-C:\GitHub\fronteo-bs\KibitEye\sources\application_ea\Build　へ移動
+```
+C:\GitHub\fronteo-bs\KibitEye\sources\application_ea\Build　
+```
+へ移動
 
 「Publish_KibitEye_Updater_x64_Build.bat」ファイルを実行する
 　→GitHubのリリースIssueにリリース日として年月を入力する（テンプレートの記述を参照して修正する）
@@ -23,5 +32,8 @@ C:\GitHub\fronteo-bs\KibitEye\sources\application_ea\Build　へ移動
 
 ### アップデータのzipファイルを作成
 「update_files_ke」フォルダで圧縮先を指定し、zipファイル名をKEの名前に変更する → update_files_ke_「リリース日」_「バージョン名」.zip
-C:\create_KE_installer_iso\iso_files 以下に移動する。
+```
+C:\create_KE_installer_iso\iso_files
+```
+に移動する。
 
